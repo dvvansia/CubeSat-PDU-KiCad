@@ -1,0 +1,1048 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "b68099e3-74a9-5521-8b4e-607c09fdaecc")
+	(paper "A4")
+	(title_block
+		(title "CubeSat PDU - Sheet 03: VOLTAGE_REGULATION")
+		(date "2026-12-10")
+		(rev "1.0")
+		(company "Educational design - NOT flight qualified")
+		(comment 1 "Hierarchical sheet VOLTAGE_REGULATION")
+		(comment 2 "Parent: ROOT (CubeSat_PDU.kicad_sch)")
+	)
+	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286)
+						(xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794)
+						(xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Regulator_Linear:LM1117MP-3.3"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -3.81 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LM1117MP-3.3"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm1117.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "800mA Low-Dropout Linear Regulator, 3.3V fixed output, SOT-223"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "linear regulator ldo fixed positive"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?223*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LM1117MP-3.3_0_1"
+				(rectangle
+					(start -5.08 -5.08)
+					(end 5.08 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LM1117MP-3.3_1_1"
+				(pin power_in line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Regulator_Linear:LM2937xMP"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -3.81 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LM2937xMP"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+				(at 0 5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2937.pdf"
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "500-mA Low Dropout Regulator, SOT-223"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Voltage Regulator Low Dropuout Positive LDO"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?223*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LM2937xMP_0_1"
+				(rectangle
+					(start -5.08 -5.08)
+					(end 5.08 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LM2937xMP_1_1"
+				(pin power_in line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction (at 35.56 74.93) (diameter 0) (color 0 0 0 0) (uuid "2543cccc-4b99-573a-aaf5-65b4d50f19d4"))
+	(junction (at 50.8 48.26) (diameter 0) (color 0 0 0 0) (uuid "98123ceb-443c-51a7-a28d-e582c4d74ceb"))
+	(junction (at 50.8 101.6) (diameter 0) (color 0 0 0 0) (uuid "1ea0ba75-0821-54a2-aebd-f1f171a331ce"))
+	(junction (at 68.58 48.26) (diameter 0) (color 0 0 0 0) (uuid "478d3cd2-9e73-5363-858b-c4cd37e237fb"))
+	(junction (at 68.58 101.6) (diameter 0) (color 0 0 0 0) (uuid "9f403900-d4fc-50b0-b33f-29e89a36e5b9"))
+	(junction (at 124.46 48.26) (diameter 0) (color 0 0 0 0) (uuid "9461dd47-c3c7-57ad-9873-b867dab3b573"))
+	(junction (at 124.46 101.6) (diameter 0) (color 0 0 0 0) (uuid "247aafda-b3ed-5217-b279-e51d1fc486bc"))
+	(junction (at 142.24 48.26) (diameter 0) (color 0 0 0 0) (uuid "43f42f49-ee22-5e2f-9c94-673724a823bd"))
+	(junction (at 142.24 101.6) (diameter 0) (color 0 0 0 0) (uuid "3863e1f4-7e66-52ee-abaf-527e1d0e6122"))
+	(wire (pts (xy 22.86 74.93) (xy 35.56 74.93)) (stroke (width 0) (type default)) (uuid "9a6b4b14-2391-5616-9494-9efcb1eaf6d6"))
+	(wire (pts (xy 35.56 48.26) (xy 35.56 74.93)) (stroke (width 0) (type default)) (uuid "947b2625-229a-51f7-8f52-e1fd7e38a5cf"))
+	(wire (pts (xy 35.56 74.93) (xy 35.56 101.6)) (stroke (width 0) (type default)) (uuid "a45cbe8c-7ea2-5767-a243-cde9c3a763a2"))
+	(wire (pts (xy 35.56 48.26) (xy 50.8 48.26)) (stroke (width 0) (type default)) (uuid "a1646be5-35ea-54df-89b9-979365d2883d"))
+	(wire (pts (xy 50.8 48.26) (xy 68.58 48.26)) (stroke (width 0) (type default)) (uuid "a9848ae6-9a9f-535e-a1a1-e306b0af5bef"))
+	(wire (pts (xy 68.58 48.26) (xy 91.44 48.26)) (stroke (width 0) (type default)) (uuid "aeb57328-0bef-56a4-a6ea-4cc86ee69880"))
+	(wire (pts (xy 50.8 48.26) (xy 50.8 50.8)) (stroke (width 0) (type default)) (uuid "92840619-69b4-591e-8247-b8ab4e2c1e9f"))
+	(wire (pts (xy 68.58 48.26) (xy 68.58 50.8)) (stroke (width 0) (type default)) (uuid "556533dc-a37f-5571-b9a7-50710b8e5809"))
+	(wire (pts (xy 106.68 48.26) (xy 124.46 48.26)) (stroke (width 0) (type default)) (uuid "8889be19-bbc6-54e6-a6b5-f46547732d00"))
+	(wire (pts (xy 124.46 48.26) (xy 142.24 48.26)) (stroke (width 0) (type default)) (uuid "cb1cc005-6aa0-56cb-8c10-bab7a3a78e82"))
+	(wire (pts (xy 142.24 48.26) (xy 182.88 48.26)) (stroke (width 0) (type default)) (uuid "d835d76c-287f-5b8d-b36a-2d757f6df9e2"))
+	(wire (pts (xy 124.46 48.26) (xy 124.46 50.8)) (stroke (width 0) (type default)) (uuid "a61d3710-c34f-5361-8620-93fb5287f064"))
+	(wire (pts (xy 142.24 48.26) (xy 142.24 43.18)) (stroke (width 0) (type default)) (uuid "81ee75e7-f269-5f02-a223-c7df4056183c"))
+	(wire (pts (xy 35.56 101.6) (xy 50.8 101.6)) (stroke (width 0) (type default)) (uuid "02f809db-ac3f-5563-a0c3-851dce21a8af"))
+	(wire (pts (xy 50.8 101.6) (xy 68.58 101.6)) (stroke (width 0) (type default)) (uuid "4f934838-021d-59c5-9940-19feb5de92a6"))
+	(wire (pts (xy 68.58 101.6) (xy 91.44 101.6)) (stroke (width 0) (type default)) (uuid "bda65296-cb6e-5106-8fc8-194f5424b891"))
+	(wire (pts (xy 50.8 101.6) (xy 50.8 104.14)) (stroke (width 0) (type default)) (uuid "cd96ddb5-562a-564b-8665-5b30e89e42c7"))
+	(wire (pts (xy 68.58 101.6) (xy 68.58 104.14)) (stroke (width 0) (type default)) (uuid "337809f0-10db-5673-a0d7-64e34bd34201"))
+	(wire (pts (xy 106.68 101.6) (xy 124.46 101.6)) (stroke (width 0) (type default)) (uuid "49ffff28-a6df-5e54-8969-b2486196b6c5"))
+	(wire (pts (xy 124.46 101.6) (xy 142.24 101.6)) (stroke (width 0) (type default)) (uuid "81164f46-5b2f-51f8-b4e1-6e06cabf5540"))
+	(wire (pts (xy 142.24 101.6) (xy 182.88 101.6)) (stroke (width 0) (type default)) (uuid "7c500ec4-f593-53b4-bee5-747b098a5164"))
+	(wire (pts (xy 124.46 101.6) (xy 124.46 104.14)) (stroke (width 0) (type default)) (uuid "682a0e3d-658a-5862-b2c6-0bd31c8461a0"))
+	(wire (pts (xy 142.24 101.6) (xy 142.24 96.52)) (stroke (width 0) (type default)) (uuid "58e4390b-52c5-54c5-af25-239ac8f28c9b"))
+	(rectangle (start 30.48 33.02) (end 187.96 68.58) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "1c10b3a6-a33c-5815-bbfd-20d0ca22ead2"))
+	(rectangle (start 30.48 86.36) (end 187.96 121.92) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "b9aaacb7-1838-53e9-aeab-114f691d50e5"))
+	(text "5 V REGULATOR STAGE (U1 TI LM2937IMP-5.0)" (exclude_from_sim no) (at 31.75 34.29 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "5ea3693c-8f57-5947-8de3-7dcdc3d9a162"))
+	(text "3.3 V REGULATOR STAGE (U2 TI LM1117IMP-3.3)" (exclude_from_sim no) (at 31.75 87.63 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "204913bc-409f-5e91-9dac-7acf6daa89e5"))
+	(text "DESIGN NOTES - VOLTAGE_REGULATION  (fixed-output linear regulators: no feedback divider required)\nU1 TI LM2937IMP-5.0, SOT-223: pin 1 INPUT, pin 2 GND (= tab), pin 3 OUTPUT. 400 mA max in SOT-223,\n   VIN up to 26 V (60 V transient), dropout 0.5 V typ / 1.0 V max. COUT >= 10 uF, ESR 0.01-3 Ohm -> C9.\n   Recommended VIN >= VOUT + 1 V: full 5 V regulation is guaranteed for VIN_PROTECTED >= 6.0 V.\nU2 TI LM1117IMP-3.3, SOT-223: pin 1 GND, pin 2 OUTPUT (= tab), pin 3 INPUT. 800 mA, VIN 15 V rec.\n   (20 V abs max), dropout 1.2 V max. COUT >= 10 uF tantalum, ESR 0.3-22 Ohm -> C12. CIN 10 uF (C10).\n   Fed from VIN_PROTECTED (not from +5V) so that U1 stays inside its 400 mA SOT-223 limit.\nThermal, worst case VIN_PROTECTED = 8.05 V (full battery):  U1 0.76 W -> +44 C (RthJA 58.3 C/W),\n   U2 0.95 W -> +59 C (RthJA 61.6 C/W). In vacuum there is no convection: use large copper pours." (exclude_from_sim no) (at 22.86 132.08 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "9cb51ee2-ba53-5ebf-9f97-50b8f6e54fca"))
+	(label "VIN_PROTECTED" (at 24.13 74.93 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fb5af970-bc07-5ce9-91a5-66215daec827"))
+	(label "+5V_MAIN" (at 157.48 48.26 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2a1c3781-3897-53bb-b182-3000e8f36aa0"))
+	(label "+3V3_MAIN" (at 157.48 101.6 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5842d5b4-f5e2-5f07-b689-9929d9924b2f"))
+	(hierarchical_label "VIN_PROTECTED" (shape input) (at 22.86 74.93 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f9d9e3bf-804b-50a7-b330-8eb716624712"))
+	(hierarchical_label "+5V_MAIN" (shape output) (at 182.88 48.26 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1afad747-f0b7-5175-9328-31ff8e59b8ed"))
+	(hierarchical_label "+3V3_MAIN" (shape output) (at 182.88 101.6 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "95a6bfe6-2373-5b91-9f66-27e28c32528a"))
+	(symbol (lib_id "Device:C") (at 50.8 54.61 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "cbc2c37d-d4a5-5f7f-9735-04742d87b900")
+		(property "Reference" "C7" (at 53.34 53.34 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10uF 25V" (at 53.34 55.88 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 53.34 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 53.34 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor" (at 53.34 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "10uF 25V X7R 1206" (at 53.34 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "" (at 53.34 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "a80132f9-ea0a-5890-81b8-440e3b5aa7b1"))
+		(pin "2" (uuid "edd60dc0-5a97-519d-8fb8-8037cc3611d5"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "C7") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 50.8 58.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "df0fd489-478a-5e34-925a-133b346e300e")
+		(property "Reference" "#PWR401" (at 50.8 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 50.8 62.82 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 50.8 65.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 50.8 65.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 50.8 65.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "8cf73593-0a9b-5ef2-8c87-2885429954f8"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "#PWR401") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 68.58 54.61 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "91f134ef-6b05-5d41-a958-5c9a53d524d5")
+		(property "Reference" "C8" (at 71.12 53.34 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF 50V" (at 71.12 55.88 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 71.12 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 71.12 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor" (at 71.12 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "100nF 50V X7R 0603" (at 71.12 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "" (at 71.12 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "0309daa0-ebc3-5089-9306-fa1e271df9d4"))
+		(pin "2" (uuid "58783c41-b271-592b-8694-dc0c27a71487"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "C8") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 68.58 58.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "a807648b-b72b-5f54-b97f-1483ff6ccdd3")
+		(property "Reference" "#PWR402" (at 68.58 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 68.58 62.82 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 68.58 65.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 68.58 65.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 68.58 65.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "70f60ea6-6e63-5978-9f17-e69723055e4e"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "#PWR402") (unit 1))))
+	)
+	(symbol (lib_id "Regulator_Linear:LM2937xMP") (at 99.06 48.26 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a11a23a0-e559-591f-89e8-19e998b28c98")
+		(property "Reference" "U1" (at 99.06 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LM2937IMP-5.0" (at 99.06 43.18 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2" (at 99.06 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm2937.pdf" (at 99.06 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "500-mA Low Dropout Regulator, SOT-223" (at 99.06 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Texas Instruments" (at 99.06 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "LM2937IMP-5.0/NOPB" (at 99.06 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Spec" "5.0 V LDO, 400 mA max (SOT-223), VIN 26 V max, dropout 0.5 V typ / 1 V max" (at 99.06 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "41ea7381-940f-537e-bcb2-58156c21967b"))
+		(pin "2" (uuid "ee091bd5-2648-5783-b6a4-90f5e86780d7"))
+		(pin "3" (uuid "4eed2a93-2597-5515-8f9a-1d07543dc8d2"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "U1") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 99.06 55.88 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "12efabfa-0477-5f4b-bfdd-8b9c30c821b6")
+		(property "Reference" "#PWR403" (at 99.06 62.23 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 99.06 60.28 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 99.06 62.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 99.06 62.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 99.06 62.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "04947321-3418-5749-bd0a-a5121f960e3a"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "#PWR403") (unit 1))))
+	)
+	(symbol (lib_id "Device:C_Polarized") (at 124.46 54.61 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "90ac8114-b630-53be-894d-e47ad606548e")
+		(property "Reference" "C9" (at 127 53.34 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "22uF 10V tant." (at 127 55.88 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B" (at 127 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 127 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Tantalum capacitor" (at 127 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "22uF 10V solid tantalum, case B 3528, ESR 0.3-3 Ohm (meets LM2937 0.01-3 Ohm and LM1117 0.3-22 Ohm)" (at 127 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "" (at 127 58.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "d7899805-fd41-5b3a-9f30-ea061d8563f7"))
+		(pin "2" (uuid "c10eec0f-29a8-5b0e-9f2f-ef2da68ab864"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "C9") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 124.46 58.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "9b5a1688-02ad-563e-ad15-1cce44e57f00")
+		(property "Reference" "#PWR404" (at 124.46 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 124.46 62.82 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 124.46 65.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 124.46 65.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 124.46 65.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "36389b55-d5d8-5777-a07b-4494d5a2f2c8"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "#PWR404") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 142.24 43.18 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1f93c809-b02a-5214-b781-12e954e4e45c")
+		(property "Reference" "TP2" (at 144.145 38.735 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "+5V_MAIN" (at 144.145 40.64 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 144.145 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 144.145 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 144.145 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "1.5 mm round SMD test pad (no part)" (at 144.145 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "cc93a8ca-89c4-5823-991d-928cd87eb0f2"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "TP2") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 50.8 107.95 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d5bceea6-eeae-5fe8-bf49-908f64a6faee")
+		(property "Reference" "C10" (at 53.34 106.68 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10uF 25V" (at 53.34 109.22 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 53.34 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 53.34 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor" (at 53.34 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "10uF 25V X7R 1206" (at 53.34 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "" (at 53.34 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "6711a419-8c6d-5c29-bee7-7d8e9cb77a43"))
+		(pin "2" (uuid "0fdd998e-d1f1-59a0-8958-67c8efac0e78"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "C10") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 50.8 111.76 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "138f77f3-612b-520d-a5c5-311a93d210e8")
+		(property "Reference" "#PWR405" (at 50.8 118.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 50.8 116.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 50.8 118.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 50.8 118.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 50.8 118.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ef765902-c888-522d-a768-566a52b39080"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "#PWR405") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 68.58 107.95 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9937ecb8-6e02-53ee-82ce-fafcf1108631")
+		(property "Reference" "C11" (at 71.12 106.68 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF 50V" (at 71.12 109.22 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 71.12 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 71.12 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor" (at 71.12 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "100nF 50V X7R 0603" (at 71.12 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "" (at 71.12 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "f1234e51-bc1d-54ae-b7c2-5661a60dd2b7"))
+		(pin "2" (uuid "a0b78911-8fc8-5e6e-a1c1-0ae3038f3534"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "C11") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 68.58 111.76 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "058ab6c4-de42-54c0-ae19-f98b855aab4c")
+		(property "Reference" "#PWR406" (at 68.58 118.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 68.58 116.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 68.58 118.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 68.58 118.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 68.58 118.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "88f336af-764e-5caa-9343-5f26065c6aea"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "#PWR406") (unit 1))))
+	)
+	(symbol (lib_id "Regulator_Linear:LM1117MP-3.3") (at 99.06 101.6 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6718a4f3-5495-5d98-953e-e48ae081b39f")
+		(property "Reference" "U2" (at 99.06 93.98 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LM1117IMP-3.3" (at 99.06 96.52 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2" (at 99.06 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm1117.pdf" (at 99.06 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "800mA Low-Dropout Linear Regulator, 3.3V fixed output, SOT-223" (at 99.06 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Texas Instruments" (at 99.06 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "LM1117IMP-3.3/NOPB" (at 99.06 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Spec" "3.3 V LDO, 800 mA, VIN 15 V rec. / 20 V abs max, dropout 1.2 V max @ 800 mA" (at 99.06 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "3" (uuid "04811b38-4892-567b-ad14-702548367727"))
+		(pin "1" (uuid "11e232f6-fea6-54d0-9964-2e41d40dd134"))
+		(pin "2" (uuid "0c55f1af-e0db-59eb-9a46-fa99f1d59b08"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "U2") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 99.06 109.22 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "ab19825f-14c9-587f-9e59-8799aa4557a0")
+		(property "Reference" "#PWR407" (at 99.06 115.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 99.06 113.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 99.06 116.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 99.06 116.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 99.06 116.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "3f2504d8-c3c2-5b4e-8a3b-a5a54aaaae30"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "#PWR407") (unit 1))))
+	)
+	(symbol (lib_id "Device:C_Polarized") (at 124.46 107.95 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "85cbf965-fe2d-5e5c-b4b6-bb4da4749cb1")
+		(property "Reference" "C12" (at 127 106.68 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "22uF 10V tant." (at 127 109.22 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B" (at 127 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 127 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Tantalum capacitor" (at 127 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "22uF 10V solid tantalum, case B 3528, ESR 0.3-3 Ohm (meets LM2937 0.01-3 Ohm and LM1117 0.3-22 Ohm)" (at 127 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "" (at 127 111.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "c6fa6353-b137-5324-8171-80f8cbfd574d"))
+		(pin "2" (uuid "a1eea560-b457-57d8-81d8-501a1c7379fa"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "C12") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 124.46 111.76 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "2bcf1053-db5d-5b37-b4e4-0495dcf8166c")
+		(property "Reference" "#PWR408" (at 124.46 118.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 124.46 116.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 124.46 118.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 124.46 118.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 124.46 118.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "3b138d7d-ec2a-5cba-8f6d-58bcc14a2375"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "#PWR408") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 142.24 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "92e4ee3c-01c2-5d2b-b78f-7f82fbb9aa50")
+		(property "Reference" "TP3" (at 144.145 92.075 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "+3V3_MAIN" (at 144.145 93.98 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 144.145 96.52 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 144.145 96.52 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 144.145 96.52 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "1.5 mm round SMD test pad (no part)" (at 144.145 96.52 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "1d5664ee-c82b-5a8f-a053-6501fcaf0186"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02" (reference "TP3") (unit 1))))
+	)
+	(embedded_fonts no)
+)

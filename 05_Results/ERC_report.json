@@ -1,0 +1,34 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-10T10:39:41+0100",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/b8a26f8c-23fd-5b97-a784-2b266f781782",
+            "violations": []
+        },
+        {
+            "path": "/POWER_INPUT/",
+            "uuid_path": "/b8a26f8c-23fd-5b97-a784-2b266f781782/ae0230e3-a3eb-5e8c-bbd0-32b92892c6bb",
+            "violations": []
+        },
+        {
+            "path": "/INPUT_PROTECTION/",
+            "uuid_path": "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac",
+            "violations": []
+        },
+        {
+            "path": "/VOLTAGE_REGULATION/",
+            "uuid_path": "/b8a26f8c-23fd-5b97-a784-2b266f781782/61321875-29ab-51e7-9da3-32f824cf0a02",
+            "violations": []
+        },
+        {
+            "path": "/POWER_DISTRIBUTION/",
+            "uuid_path": "/b8a26f8c-23fd-5b97-a784-2b266f781782/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9",
+            "violations": []
+        }
+    ],
+    "source": "CubeSat_PDU.kicad_sch"
+}

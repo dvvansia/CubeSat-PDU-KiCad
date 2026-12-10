@@ -1,0 +1,1359 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "f31182a6-42b7-5082-9548-21d3010802fd")
+	(paper "A4")
+	(title_block
+		(title "CubeSat PDU - Sheet 02: INPUT_PROTECTION")
+		(date "2026-12-10")
+		(rev "1.0")
+		(company "Educational design - NOT flight qualified")
+		(comment 1 "Hierarchical sheet INPUT_PROTECTION")
+		(comment 2 "Parent: ROOT (CubeSat_PDU.kicad_sch)")
+	)
+	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Diode:SMAJ10A"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SMAJ10A"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SMA"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
+				(at -1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "400W unidirectional Transient Voltage Suppressor, 10.0Vr, SMA(DO-214AC)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "unidirectional diode TVS voltage suppressor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "D*SMA*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SMAJ10A_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy -1.27 1.27)
+						(xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27)
+						(xy 1.27 -1.27)
+						(xy -1.27 0)
+						(xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SMAJ10A_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:DMP3099L"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "DMP3099L"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMP3099L.pdf"
+				(at 5.08 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" "-3.8A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "P-Channel MOSFET"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "DMP3099L_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905)
+						(xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0)
+						(xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778)
+						(xy 3.302 1.778)
+						(xy 3.302 -1.778)
+						(xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508)
+						(xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27)
+						(xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0)
+						(xy 1.27 0.381)
+						(xy 1.27 -0.381)
+						(xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54)
+						(xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54)
+						(xy 2.54 0)
+						(xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 -0.381)
+						(xy 3.683 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381)
+						(xy 2.921 0.254)
+						(xy 3.683 0.254)
+						(xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "DMP3099L_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction (at 63.5 71.12) (diameter 0) (color 0 0 0 0) (uuid "d9435969-0a9c-5d8c-9c29-e792643e6295"))
+	(junction (at 111.76 71.12) (diameter 0) (color 0 0 0 0) (uuid "47220866-0ce8-5a72-b82d-2edcd92372e0"))
+	(junction (at 129.54 71.12) (diameter 0) (color 0 0 0 0) (uuid "239050c3-abc8-560a-bcac-48e363ad0362"))
+	(junction (at 144.78 71.12) (diameter 0) (color 0 0 0 0) (uuid "848c2a28-629d-52be-9d66-a6a92ad3fea2"))
+	(junction (at 154.94 71.12) (diameter 0) (color 0 0 0 0) (uuid "c8682a3f-b6e8-550e-a791-38b9baf5e02c"))
+	(wire (pts (xy 22.86 71.12) (xy 41.91 71.12)) (stroke (width 0) (type default)) (uuid "cc8ca971-8b54-5d7e-9ffc-03af27d19036"))
+	(wire (pts (xy 49.53 71.12) (xy 63.5 71.12)) (stroke (width 0) (type default)) (uuid "81868855-c0ca-5b9b-8282-c689a7e9ee99"))
+	(wire (pts (xy 63.5 71.12) (xy 86.36 71.12)) (stroke (width 0) (type default)) (uuid "3ac00dae-e2cc-52ed-beaf-efa0a2f0e9c6"))
+	(wire (pts (xy 63.5 71.12) (xy 63.5 77.47)) (stroke (width 0) (type default)) (uuid "a8d44eb2-f347-5439-be41-1c399083a0e3"))
+	(wire (pts (xy 91.44 78.74) (xy 91.44 82.55)) (stroke (width 0) (type default)) (uuid "8993d384-eec8-54d8-9df6-df3779a5aa41"))
+	(wire (pts (xy 96.52 71.12) (xy 111.76 71.12)) (stroke (width 0) (type default)) (uuid "7dedd4dc-8f06-5541-a6fb-7900e390913b"))
+	(wire (pts (xy 111.76 71.12) (xy 129.54 71.12)) (stroke (width 0) (type default)) (uuid "d7afffd8-f45d-5d6a-8ae1-b2a0d20bc670"))
+	(wire (pts (xy 129.54 71.12) (xy 144.78 71.12)) (stroke (width 0) (type default)) (uuid "8dfb2a6c-4435-5f73-916b-c2434a512781"))
+	(wire (pts (xy 144.78 71.12) (xy 154.94 71.12)) (stroke (width 0) (type default)) (uuid "7da05c12-5483-5f80-a693-1d3124dbda0b"))
+	(wire (pts (xy 154.94 71.12) (xy 190.5 71.12)) (stroke (width 0) (type default)) (uuid "4f1d451f-3226-5f07-ac09-081658fcf245"))
+	(wire (pts (xy 111.76 71.12) (xy 111.76 73.66)) (stroke (width 0) (type default)) (uuid "86d94f00-9675-54e4-a9bf-85c95c64ed1b"))
+	(wire (pts (xy 129.54 71.12) (xy 129.54 73.66)) (stroke (width 0) (type default)) (uuid "313915ce-3eb4-5b34-b475-90a7678e443a"))
+	(wire (pts (xy 144.78 71.12) (xy 144.78 66.04)) (stroke (width 0) (type default)) (uuid "095e98a2-484a-5726-a112-6fbf140593b6"))
+	(rectangle (start 33.02 53.34) (end 76.2 96.52) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "682c58a8-e0f1-57ce-907e-ff010eb8ece8"))
+	(rectangle (start 78.74 53.34) (end 104.14 96.52) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "131a2fd2-e9d9-588d-a27d-f37b29e08225"))
+	(rectangle (start 106.68 53.34) (end 176.53 96.52) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "40f5b1fb-fd92-53eb-bb06-cbd47c559998"))
+	(text "FUSE + TVS CLAMP" (exclude_from_sim no) (at 34.29 54.61 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "f189f694-5211-5d0d-93d8-26b6daafee6e"))
+	(text "REVERSE POLARITY" (exclude_from_sim no) (at 80.01 54.61 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "75e1c0f8-36ae-5118-85d7-59e4b2ce1521"))
+	(text "FILTER / OUTPUT" (exclude_from_sim no) (at 107.95 54.61 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "75f18ae9-fa11-5abf-88d7-b511069bea28"))
+	(text "DESIGN NOTES - INPUT_PROTECTION\n1. F1 Littelfuse 0466002.NR: 2 A / 63 V very fast-acting 1206 chip fuse (cold R ~30 mOhm).\n   Normal bus current ~0.5 A (see power budget) = 25 % of rating.\n2. D3 Littelfuse SMAJ10A: 400 W TVS, VR 10 V, VBR 11.1-12.3 V, VC 17.0 V @ 23.5 A.\n   Placed after F1: a sustained over-voltage makes D3 conduct and opens F1 (crowbar).\n3. Q1 Diodes Inc. DMP3099L P-MOSFET: drain = input, source = output, gate to GND via R1.\n   Correct polarity: body diode conducts first, then VGS = -VIN (-6 .. -10 V) turns Q1 fully on (65 mOhm).\n   Reversed input: VGS >= 0, Q1 off, body diode reverse-biased -> downstream protected.\n   Worst-case |VGS| = D3 clamp 17 V < 20 V VGS(max). D1/D2 already block reversed connectors;\n   Q1 is a second, independent layer against harness / bus-injection faults.\n4. PWR_FLAG on VIN_PROTECTED: power reaches this net only through passive parts (F1, Q1),\n   so the flag tells ERC this net is intentionally supplied. It does not hide any error." (exclude_from_sim no) (at 22.86 116.84 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "9ccb2b60-a44a-5552-9d72-98d0465ec697"))
+	(label "VIN_MAIN" (at 27.94 71.12 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "737f6b7b-4938-5606-8fc3-dcf70ca661c7"))
+	(label "VIN_FUSED" (at 50.8 71.12 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "83bfd1bc-f034-5674-a8eb-4367d380aecc"))
+	(label "VIN_PROTECTED" (at 160.02 71.12 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5d594024-562b-5559-b20d-367f58a8dc3d"))
+	(hierarchical_label "VIN_MAIN" (shape input) (at 22.86 71.12 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4f519048-b4a7-571a-ac2f-b38ae93d821c"))
+	(hierarchical_label "VIN_PROTECTED" (shape output) (at 190.5 71.12 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c922c4b8-c89c-5a0b-a5f1-89bd9636b3eb"))
+	(symbol (lib_id "Device:Fuse") (at 45.72 71.12 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "89993779-cdae-545e-b236-d0f80920b215")
+		(property "Reference" "F1" (at 45.72 67.31 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "2A 0466002.NR" (at 45.72 74.93 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric" (at 45.72 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "https://www.littelfuse.com/products/fuses/surface-mount-fuses/thin-film-chip-fuses/466" (at 45.72 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Fuse" (at 45.72 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Littelfuse" (at 45.72 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "0466002.NR" (at 45.72 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Spec" "2 A, 63 V AC/DC, very fast-acting thin-film chip fuse, 1206" (at 45.72 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "3003a05b-daf0-5cfd-86fa-d7b2e366efb4"))
+		(pin "2" (uuid "bd7e21eb-015d-51e5-89ed-b56805ed6489"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac" (reference "F1") (unit 1))))
+	)
+	(symbol (lib_id "Diode:SMAJ10A") (at 63.5 81.28 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7b65e22a-8050-5fca-97da-648026a5612f")
+		(property "Reference" "D3" (at 66.04 80.01 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "SMAJ10A" (at 66.04 82.55 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Diode_SMD:D_SMA" (at 66.04 85.09 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet" (at 66.04 85.09 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 10.0Vr, SMA(DO-214AC)" (at 66.04 85.09 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Littelfuse" (at 66.04 85.09 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "SMAJ10A" (at 66.04 85.09 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "400 W TVS, VR 10 V, VBR 11.1-12.3 V, VC 17.0 V @ 23.5 A, SMA" (at 66.04 85.09 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "d1bc7a8c-6e43-59e4-bbc9-14d80e865a5e"))
+		(pin "2" (uuid "3efe3ff2-cb0c-5caf-aa16-5a192cc6353a"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac" (reference "D3") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 63.5 85.09 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "71ffdeda-6a2e-57ed-b79a-ceb4eef608a1")
+		(property "Reference" "#PWR301" (at 63.5 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 63.5 89.49 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 63.5 92.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 63.5 92.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 63.5 92.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "50857e4c-77db-571e-b086-b77aa2089f04"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac" (reference "#PWR301") (unit 1))))
+	)
+	(symbol (lib_id "Transistor_FET:DMP3099L") (at 91.44 73.66 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fcc82a77-2264-54bd-9d86-048bfae4db86")
+		(property "Reference" "Q1" (at 91.44 64.77 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "DMP3099L" (at 91.44 67.31 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 91.44 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMP3099L.pdf" (at 91.44 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "-3.8A Id, -30V Vds, P-Channel MOSFET, SOT-23" (at 91.44 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Diodes Inc." (at 91.44 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "DMP3099L-7" (at 91.44 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Spec" "P-ch MOSFET, VDS -30 V, VGS +/-20 V, ID -3.8 A, RDS(on) 65 mOhm @ -10 V, SOT-23" (at 91.44 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "32bbe517-be7c-5ce6-8126-71dfa10413e0"))
+		(pin "3" (uuid "98236745-8325-54b6-9f46-469c55a407d1"))
+		(pin "2" (uuid "21729adc-b5fc-5759-a9c2-67f445fb98d1"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac" (reference "Q1") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 91.44 86.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "58f22d8f-ccf2-5d22-87d2-bf81efe8277c")
+		(property "Reference" "R1" (at 93.98 85.09 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10k" (at 93.98 87.63 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 93.98 90.17 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 93.98 90.17 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Resistor" (at 93.98 90.17 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "10 kOhm 1% 0.1 W 0603" (at 93.98 90.17 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "4f8ab295-47a2-5c00-b476-3d4fd8cfb750"))
+		(pin "2" (uuid "2e96d4da-217a-598e-b0b1-2c7f44c31a1b"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac" (reference "R1") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 91.44 90.17 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "5457708e-cb2c-550d-ac29-ddc656b27246")
+		(property "Reference" "#PWR302" (at 91.44 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 91.44 94.57 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 91.44 97.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 91.44 97.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 91.44 97.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "79f4b579-cda3-512c-9796-efadfc8687c8"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac" (reference "#PWR302") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 111.76 77.47 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "08632ed0-a2b9-5c35-8bf3-e7944ff97e82")
+		(property "Reference" "C5" (at 114.3 76.2 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10uF 25V" (at 114.3 78.74 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 114.3 81.28 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 114.3 81.28 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor" (at 114.3 81.28 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "10uF 25V X7R 1206" (at 114.3 81.28 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "" (at 114.3 81.28 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "1c544115-075e-5d92-b031-b312cecccbe9"))
+		(pin "2" (uuid "c4b17c32-ab06-573c-aed5-c565f0b09243"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac" (reference "C5") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 111.76 81.28 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "e8d040f4-ea16-5a11-a7d1-2746ca331ec3")
+		(property "Reference" "#PWR303" (at 111.76 87.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 111.76 85.68 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 111.76 88.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 111.76 88.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 111.76 88.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "1a8ae53c-2f0d-5553-a8fd-f8c4a646cf48"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac" (reference "#PWR303") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 129.54 77.47 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "77e967dd-4952-5757-97e9-aa94c2177e5d")
+		(property "Reference" "C6" (at 132.08 76.2 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF 50V" (at 132.08 78.74 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 132.08 81.28 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 132.08 81.28 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor" (at 132.08 81.28 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "100nF 50V X7R 0603" (at 132.08 81.28 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "" (at 132.08 81.28 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "8b3b89e9-0012-54ec-b4c2-abf7c9314fbd"))
+		(pin "2" (uuid "ae3c0f44-ddaf-5467-bca3-8525dbfa6ae4"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac" (reference "C6") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 129.54 81.28 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "868ea7d7-fcb6-50c6-9cb7-32d4bca15eec")
+		(property "Reference" "#PWR304" (at 129.54 87.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 129.54 85.68 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 129.54 88.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 129.54 88.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 129.54 88.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "78318f7c-42ce-5911-95b9-99bd7f2c6db1"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac" (reference "#PWR304") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 144.78 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "18affd9f-3caa-5e70-8e0e-d35edd697bfa")
+		(property "Reference" "TP1" (at 146.685 61.595 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "VIN_PROTECTED" (at 146.685 63.5 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 146.685 66.04 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 146.685 66.04 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 146.685 66.04 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "1.5 mm round SMD test pad (no part)" (at 146.685 66.04 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "08373b9c-9830-5ad7-b3be-62428acf61af"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac" (reference "TP1") (unit 1))))
+	)
+	(symbol (lib_id "power:PWR_FLAG") (at 154.94 71.12 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "07e2021e-5dbc-505d-8f4d-74e43ed4ca6d")
+		(property "Reference" "#FLG305" (at 154.94 69.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 154.94 66.92 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 154.94 69.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 154.94 69.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Special symbol for telling ERC where power comes from" (at 154.94 69.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "2b181c1e-a845-518b-b7e3-d9f2a8b5ab82"))
+		(instances (project "CubeSat_PDU" (path "/b8a26f8c-23fd-5b97-a784-2b266f781782/8e8506c2-5ba1-5032-aba2-45f7a37520ac" (reference "#FLG305") (unit 1))))
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,70 @@
+{
+  "board": {
+    "design_settings": {}
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "CubeSat_PDU.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "priority": 2147483647
+      }
+    ],
+    "meta": {
+      "version": 4
+    }
+  },
+  "pcbnew": {
+    "last_paths": {},
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "b8a26f8c-23fd-5b97-a784-2b266f781782",
+      "Root"
+    ],
+    [
+      "ae0230e3-a3eb-5e8c-bbd0-32b92892c6bb",
+      "POWER_INPUT"
+    ],
+    [
+      "8e8506c2-5ba1-5032-aba2-45f7a37520ac",
+      "INPUT_PROTECTION"
+    ],
+    [
+      "61321875-29ab-51e7-9da3-32f824cf0a02",
+      "VOLTAGE_REGULATION"
+    ],
+    [
+      "d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9",
+      "POWER_DISTRIBUTION"
+    ]
+  ],
+  "text_variables": {}
+}

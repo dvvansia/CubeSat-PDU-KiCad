@@ -1,0 +1,16 @@
+# KiCad backups, caches and lock files
+*-backups/
+*.bak
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+fp-info-cache
+*.lck
+~*.lck
+_autosave-*
+*.kicad_prl
+# Manufacturer datasheets (copyrighted; see 03_Documentation/Datasheet_References.md)
+02_Datasheets/*.pdf
+# Python
+__pycache__/
+*.pyc

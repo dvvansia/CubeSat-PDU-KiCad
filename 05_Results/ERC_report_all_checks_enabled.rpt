@@ -1,0 +1,19 @@
+ERC report (2026-12-10T12:44:50+0100, Encoding UTF8)
+
+***** Sheet /
+[footprint_link_issues]: Assigned footprint (d_smc) doesn't match footprint filters (D*SMA*).
+    ; warning
+    @(106.68 mm, 50.80 mm): Symbol D1 [SS34]
+[footprint_link_issues]: Assigned footprint (d_smc) doesn't match footprint filters (D*SMA*).
+    ; warning
+    @(106.68 mm, 106.68 mm): Symbol D2 [SS34]
+
+***** Sheet /POWER_INPUT/
+
+***** Sheet /INPUT_PROTECTION/
+
+***** Sheet /VOLTAGE_REGULATION/
+
+***** Sheet /POWER_DISTRIBUTION/
+
+ ** ERC messages: 2  Errors 0  Warnings 2
