@@ -152,3 +152,7 @@ Regenerating overwrites manual edits; once you edit in KiCad, treat the KiCad fi
   verified with kicad-cli netlist + ERC (0/0); footprints assigned; PDF/BOM/netlist/SVG exported; opened in the
   KiCad GUI, GUI ERC 0/0, screenshots of all 5 sheets saved.
 - Next: PCB layout + DRC, or v2 (buck regulators, per-channel eFuses, telemetry).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
